@@ -1,0 +1,27 @@
+{
+  "name": "ミンナノモンダイ｜みんなで作る、クラスの問題集",
+  "short_name": "ミンナノモンダイ",
+  "description": "子どもたちがタブレットで問題を作り、先生が確認すると、クラスのみんなに届いて解き合えるアプリです。4択・答えを書く・○✕・並べかえ・記述に対応し、分数や√、図も入れられます。気に入った問題を集めて問題集にし、印刷もできます。登録はいりません",
+  "id": "/minna-mondai/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#0f766e",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
